@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Chen — Computer Engineering</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">AC<span class="accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+      <li><a href="#projects" class="nav-link" data-page="projects">Projects</a></li>
+      <li><a href="#about" class="nav-link" data-page="about">About</a></li>
+      <li><a href="#contact" class="nav-link" data-page="contact">Contact</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">Available for internships</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HOME PAGE -->
+  <section class="page active" id="home">
+    <div class="hero">
+      <div class="hero-grid-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span class="mono accent">01</span>
+          <span>Computer Engineering Student</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="line">Building</span>
+          <span class="line">Systems That</span>
+          <span class="line accent-text">Move.</span>
+        </h1>
+        <p class="hero-desc">
+          I design and engineer intelligent machines — from autonomous aerial drones to precision robotic arms and competitive VEX robots.
+        </p>
+        <div class="hero-cta">
+          <button class="btn-primary" onclick="navigateTo('projects')">View Projects</button>
+          <button class="btn-ghost" onclick="navigateTo('contact')">Get In Touch</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num accent">3+</span>
+            <span class="stat-label">Robotics Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num accent">2x</span>
+            <span class="stat-label">VEX Competitor</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num accent">C/C++</span>
+            <span class="stat-label">Primary Stack</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-frame">
+          <div class="circuit-lines"></div>
+          <div class="robo-icon">
+            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Drone body -->
+              <rect x="70" y="80" width="60" height="40" rx="6" fill="var(--accent)" opacity="0.15" stroke="var(--accent)" stroke-width="1.5"/>
+              <!-- Drone arms -->
+              <line x1="70" y1="88" x2="30" y2="60" stroke="var(--accent)" stroke-width="1.5" opacity="0.7"/>
+              <line x1="130" y1="88" x2="170" y2="60" stroke="var(--accent)" stroke-width="1.5" opacity="0.7"/>
+              <line x1="70" y1="112" x2="30" y2="140" stroke="var(--accent)" stroke-width="1.5" opacity="0.7"/>
+              <line x1="130" y1="112" x2="170" y2="140" stroke="var(--accent)" stroke-width="1.5" opacity="0.7"/>
+              <!-- Propellers -->
+              <ellipse cx="30" cy="60" rx="18" ry="5" fill="var(--accent)" opacity="0.4"/>
+              <ellipse cx="170" cy="60" rx="18" ry="5" fill="var(--accent)" opacity="0.4"/>
+              <ellipse cx="30" cy="140" rx="18" ry="5" fill="var(--accent)" opacity="0.4"/>
+              <ellipse cx="170" cy="140" rx="18" ry="5" fill="var(--accent)" opacity="0.4"/>
+              <!-- Motor hubs -->
+              <circle cx="30" cy="60" r="5" fill="var(--accent)"/>
+              <circle cx="170" cy="60" r="5" fill="var(--accent)"/>
+              <circle cx="30" cy="140" r="5" fill="var(--accent)"/>
+              <circle cx="170" cy="140" r="5" fill="var(--accent)"/>
+              <!-- Camera/sensor -->
+              <rect x="92" y="92" width="16" height="16" rx="8" fill="var(--accent)" opacity="0.9"/>
+              <rect x="97" y="97" width="6" height="6" rx="3" fill="var(--bg-primary)"/>
+              <!-- LED indicator -->
+              <circle cx="100" cy="76" r="3" fill="var(--accent)"/>
+              <!-- Scan lines -->
+              <line x1="60" y1="155" x2="140" y2="155" stroke="var(--accent)" stroke-width="0.5" opacity="0.3"/>
+              <line x1="50" y1="162" x2="150" y2="162" stroke="var(--accent)" stroke-width="0.5" opacity="0.2"/>
+              <line x1="40" y1="169" x2="160" y2="169" stroke="var(--accent)" stroke-width="0.5" opacity="0.1"/>
+              <!-- Corner brackets -->
+              <path d="M15 20 L15 35 M15 20 L30 20" stroke="var(--accent)" stroke-width="1.5" opacity="0.5"/>
+              <path d="M185 20 L185 35 M185 20 L170 20" stroke="var(--accent)" stroke-width="1.5" opacity="0.5"/>
+              <path d="M15 180 L15 165 M15 180 L30 180" stroke="var(--accent)" stroke-width="1.5" opacity="0.5"/>
+              <path d="M185 180 L185 165 M185 180 L170 180" stroke="var(--accent)" stroke-width="1.5" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="scan-line"></div>
+          <div class="visual-label mono">SYS_ONLINE</div>
+        </div>
+        <div class="tech-pills">
+          <span class="pill">Python</span>
+          <span class="pill">C++</span>
+          <span class="pill">ROS2</span>
+          <span class="pill">Embedded C</span>
+          <span class="pill">CAD</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured Projects Strip -->
+    <div class="featured-strip">
+      <div class="strip-header">
+        <span class="mono accent">// FEATURED PROJECTS</span>
+        <button class="btn-text" onclick="navigateTo('projects')">View All →</button>
+      </div>
+      <div class="strip-cards">
+        <div class="strip-card" onclick="navigateTo('projects')">
+          <div class="strip-card-num mono accent">01</div>
+          <div class="strip-card-info">
+            <h3>Autonomous Aerial Drone</h3>
+            <p>Obstacle-avoidance UAV with real-time path planning</p>
+          </div>
+          <div class="strip-card-arrow">→</div>
+        </div>
+        <div class="strip-card" onclick="navigateTo('projects')">
+          <div class="strip-card-num mono accent">02</div>
+          <div class="strip-card-info">
+            <h3>5-DOF Robotic Arm</h3>
+            <p>Inverse kinematics & computer vision pick-and-place</p>
+          </div>
+          <div class="strip-card-arrow">→</div>
+        </div>
+        <div class="strip-card" onclick="navigateTo('projects')">
+          <div class="strip-card-num mono accent">03</div>
+          <div class="strip-card-info">
+            <h3>VEX Robotics Competition</h3>
+            <p>Autonomous & driver-controlled competition bot</p>
+          </div>
+          <div class="strip-card-arrow">→</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS PAGE -->
+  <section class="page" id="projects">
+    <div class="page-header">
+      <div class="page-tag mono accent">02 / PROJECTS</div>
+      <h2 class="page-title">What I've Built</h2>
+      <p class="page-subtitle">Engineering projects spanning embedded systems, robotics, and autonomous control.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card featured-card">
+        <div class="project-card-header">
+          <div class="project-num mono">01</div>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">ROS2</span>
+            <span class="tag">Embedded C</span>
+          </div>
+        </div>
+        <div class="project-visual drone-visual">
+          <svg viewBox="0 0 300 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="115" y="60" width="70" height="40" rx="6" fill="var(--accent)" opacity="0.1" stroke="var(--accent)" stroke-width="1"/>
+            <line x1="115" y1="68" x2="60" y2="30" stroke="var(--accent)" stroke-width="1.2" opacity="0.6"/>
+            <line x1="185" y1="68" x2="240" y2="30" stroke="var(--accent)" stroke-width="1.2" opacity="0.6"/>
+            <line x1="115" y1="92" x2="60" y2="130" stroke="var(--accent)" stroke-width="1.2" opacity="0.6"/>
+            <line x1="185" y1="92" x2="240" y2="130" stroke="var(--accent)" stroke-width="1.2" opacity="0.6"/>
+            <ellipse cx="60" cy="30" rx="28" ry="6" fill="var(--accent)" opacity="0.35" class="spin"/>
+            <ellipse cx="240" cy="30" rx="28" ry="6" fill="var(--accent)" opacity="0.35" class="spin"/>
+            <ellipse cx="60" cy="130" rx="28" ry="6" fill="var(--accent)" opacity="0.35" class="spin"/>
+            <ellipse cx="240" cy="130" rx="28" ry="6" fill="var(--accent)" opacity="0.35" class="spin"/>
+            <circle cx="60" cy="30" r="5" fill="var(--accent)"/>
+            <circle cx="240" cy="30" r="5" fill="var(--accent)"/>
+            <circle cx="60" cy="130" r="5" fill="var(--accent)"/>
+            <circle cx="240" cy="130" r="5" fill="var(--accent)"/>
+            <rect x="137" y="72" width="26" height="16" rx="8" fill="var(--accent)" opacity="0.8"/>
+            <rect x="144" y="78" width="12" height="12" rx="6" fill="var(--bg-primary)"/>
+            <!-- Signal rings -->
+            <circle cx="150" cy="80" r="18" stroke="var(--accent)" stroke-width="0.5" opacity="0.3" stroke-dasharray="4 3"/>
+            <circle cx="150" cy="80" r="30" stroke="var(--accent)" stroke-width="0.5" opacity="0.15" stroke-dasharray="4 3"/>
+          </svg>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Autonomous Aerial Drone</h3>
+          <p class="project-desc">Designed and programmed a quadcopter UAV with real-time obstacle avoidance using ultrasonic and LiDAR sensors. Implemented A* pathfinding on a Raspberry Pi co-processor with custom PID flight stabilization firmware on an STM32 microcontroller.</p>
+          <ul class="project-highlights">
+            <li>Custom PID tuning for stable hover ±5cm accuracy</li>
+            <li>Real-time 3D obstacle mapping via LiDAR</li>
+            <li>Autonomous waypoint navigation over 500m range</li>
+            <li>ROS2 telemetry & ground station dashboard</li>
+          </ul>
+          <div class="project-footer">
+            <span class="mono accent small">C / Python / ROS2 / STM32</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <div class="project-card-header">
+          <div class="project-num mono">02</div>
+          <div class="project-tags">
+            <span class="tag">C++</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">Arduino</span>
+          </div>
+        </div>
+        <div class="project-visual arm-visual">
+          <svg viewBox="0 0 260 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Base -->
+            <rect x="105" y="130" width="50" height="14" rx="3" fill="var(--accent)" opacity="0.5"/>
+            <rect x="115" y="118" width="30" height="14" rx="3" fill="var(--accent)" opacity="0.4"/>
+            <!-- Arm segment 1 -->
+            <rect x="126" y="88" width="8" height="32" rx="3" fill="var(--accent)" opacity="0.7" transform="rotate(-10 130 104)"/>
+            <!-- Arm segment 2 -->
+            <rect x="116" y="56" width="8" height="36" rx="3" fill="var(--accent)" opacity="0.6" transform="rotate(15 120 74)"/>
+            <!-- Arm segment 3 -->
+            <rect x="126" y="28" width="8" height="32" rx="3" fill="var(--accent)" opacity="0.5" transform="rotate(-20 130 44)"/>
+            <!-- Joints -->
+            <circle cx="130" cy="118" r="6" fill="var(--accent)"/>
+            <circle cx="122" cy="86" r="5" fill="var(--accent)" opacity="0.9"/>
+            <circle cx="132" cy="56" r="5" fill="var(--accent)" opacity="0.9"/>
+            <circle cx="122" cy="28" r="4" fill="var(--accent)" opacity="0.9"/>
+            <!-- Gripper -->
+            <path d="M110 18 Q122 10 134 18 L136 28 Q122 22 108 28 Z" fill="var(--accent)" opacity="0.6"/>
+            <!-- Target crosshair -->
+            <circle cx="190" cy="70" r="12" stroke="var(--accent)" stroke-width="1" opacity="0.5" stroke-dasharray="3 2"/>
+            <line x1="184" y1="70" x2="196" y2="70" stroke="var(--accent)" stroke-width="1" opacity="0.5"/>
+            <line x1="190" y1="64" x2="190" y2="76" stroke="var(--accent)" stroke-width="1" opacity="0.5"/>
+            <!-- Object -->
+            <rect x="180" y="62" width="20" height="16" rx="2" fill="var(--accent)" opacity="0.2" stroke="var(--accent)" stroke-width="0.8"/>
+          </svg>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">5-DOF Robotic Arm</h3>
+          <p class="project-desc">Built a 5 degree-of-freedom robotic arm capable of precise pick-and-place operations guided by computer vision. Implemented full inverse kinematics solver and integrated OpenCV for object detection and pose estimation.</p>
+          <ul class="project-highlights">
+            <li>Custom IK solver in C++ with Jacobian method</li>
+            <li>OpenCV color & shape object detection</li>
+            <li>Sub-millimeter repeatability with servo feedback</li>
+            <li>Serial control interface with Python GUI</li>
+          </ul>
+          <div class="project-footer">
+            <span class="mono accent small">C++ / OpenCV / Arduino / Python</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <div class="project-card-header">
+          <div class="project-num mono">03</div>
+          <div class="project-tags">
+            <span class="tag">VEX C++</span>
+            <span class="tag">PID</span>
+            <span class="tag">Odometry</span>
+          </div>
+        </div>
+        <div class="project-visual vex-visual">
+          <svg viewBox="0 0 260 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Robot chassis -->
+            <rect x="80" y="60" width="100" height="70" rx="4" fill="var(--accent)" opacity="0.1" stroke="var(--accent)" stroke-width="1.2"/>
+            <!-- Wheels -->
+            <ellipse cx="95" cy="128" rx="12" ry="7" fill="var(--accent)" opacity="0.5"/>
+            <ellipse cx="165" cy="128" rx="12" ry="7" fill="var(--accent)" opacity="0.5"/>
+            <ellipse cx="95" cy="62" rx="12" ry="7" fill="var(--accent)" opacity="0.5"/>
+            <ellipse cx="165" cy="62" rx="12" ry="7" fill="var(--accent)" opacity="0.5"/>
+            <!-- Intake mechanism -->
+            <rect x="60" y="76" width="22" height="40" rx="2" fill="var(--accent)" opacity="0.3" stroke="var(--accent)" stroke-width="0.8"/>
+            <!-- Flywheel -->
+            <circle cx="200" cy="95" r="22" stroke="var(--accent)" stroke-width="1.2" opacity="0.5"/>
+            <circle cx="200" cy="95" r="14" stroke="var(--accent)" stroke-width="0.8" opacity="0.3" stroke-dasharray="5 3"/>
+            <circle cx="200" cy="95" r="5" fill="var(--accent)" opacity="0.8"/>
+            <!-- VEX brain box -->
+            <rect x="100" y="72" width="60" height="35" rx="3" fill="var(--accent)" opacity="0.2" stroke="var(--accent)" stroke-width="0.8"/>
+            <rect x="107" y="79" width="18" height="10" rx="1" fill="var(--accent)" opacity="0.6"/>
+            <rect x="131" y="79" width="22" height="4" rx="1" fill="var(--accent)" opacity="0.3"/>
+            <rect x="131" y="86" width="14" height="4" rx="1" fill="var(--accent)" opacity="0.2"/>
+            <!-- Field lines -->
+            <line x1="50" y1="148" x2="210" y2="148" stroke="var(--accent)" stroke-width="0.5" opacity="0.2"/>
+            <line x1="55" y1="155" x2="205" y2="155" stroke="var(--accent)" stroke-width="0.5" opacity="0.1"/>
+          </svg>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">VEX Robotics Competition</h3>
+          <p class="project-desc">Led programming for a VEX Robotics team across two competition seasons. Developed full autonomous routines using odometry-based positioning and multi-PID controllers for drive, intake, and shooting mechanisms.</p>
+          <ul class="project-highlights">
+            <li>Odometry position tracking system from scratch</li>
+            <li>Pure pursuit path-following algorithm</li>
+            <li>Autonomous skills routine scoring 45+ points</li>
+            <li>State machine for driver-assist automation</li>
+          </ul>
+          <div class="project-footer">
+            <span class="mono accent small">VEX C++ / PROS / PID / Odometry</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Skills section on projects page -->
+    <div class="skills-section">
+      <div class="skills-header mono accent">// TECHNICAL SKILLS</div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <div class="skill-group-title">Languages</div>
+          <div class="skill-bars">
+            <div class="skill-bar"><span>C / C++</span><div class="bar"><div class="bar-fill" style="--w:92%"></div></div></div>
+            <div class="skill-bar"><span>Python</span><div class="bar"><div class="bar-fill" style="--w:85%"></div></div></div>
+            <div class="skill-bar"><span>Embedded C</span><div class="bar"><div class="bar-fill" style="--w:80%"></div></div></div>
+            <div class="skill-bar"><span>MATLAB</span><div class="bar"><div class="bar-fill" style="--w:65%"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-title">Frameworks & Tools</div>
+          <div class="skill-bars">
+            <div class="skill-bar"><span>ROS2</span><div class="bar"><div class="bar-fill" style="--w:75%"></div></div></div>
+            <div class="skill-bar"><span>OpenCV</span><div class="bar"><div class="bar-fill" style="--w:78%"></div></div></div>
+            <div class="skill-bar"><span>Git</span><div class="bar"><div class="bar-fill" style="--w:88%"></div></div></div>
+            <div class="skill-bar"><span>SolidWorks / CAD</span><div class="bar"><div class="bar-fill" style="--w:70%"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-title">Hardware</div>
+          <div class="skill-bars">
+            <div class="skill-bar"><span>STM32 / ARM MCU</span><div class="bar"><div class="bar-fill" style="--w:82%"></div></div></div>
+            <div class="skill-bar"><span>Raspberry Pi</span><div class="bar"><div class="bar-fill" style="--w:88%"></div></div></div>
+            <div class="skill-bar"><span>Arduino</span><div class="bar"><div class="bar-fill" style="--w:92%"></div></div></div>
+            <div class="skill-bar"><span>PCB Design</span><div class="bar"><div class="bar-fill" style="--w:58%"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT PAGE -->
+  <section class="page" id="about">
+    <div class="about-layout">
+      <div class="about-left">
+        <div class="page-tag mono accent">03 / ABOUT</div>
+        <h2 class="page-title">Alex Chen</h2>
+        <div class="about-subtitle">Computer Engineering Student</div>
+
+        <div class="about-bio">
+          <p>I'm a third-year Computer Engineering student passionate about building systems that exist at the intersection of software and the physical world. Robotics isn't just a field to me — it's a language for making things move, think, and adapt.</p>
+          <p>From soldering motor driver boards at midnight to debugging PID loops in competition pits, I thrive in the chaos of making complex systems actually work. I believe the best engineers aren't afraid to break things to understand them.</p>
+          <p>Currently seeking internship opportunities in robotics, embedded systems, or autonomous vehicle development for Summer 2025.</p>
+        </div>
+
+        <div class="about-details">
+          <div class="detail-row">
+            <span class="mono accent small">PROGRAM</span>
+            <span>Computer Engineering, B.Eng</span>
+          </div>
+          <div class="detail-row">
+            <span class="mono accent small">YEAR</span>
+            <span>3rd Year (Expected Grad 2026)</span>
+          </div>
+          <div class="detail-row">
+            <span class="mono accent small">LOCATION</span>
+            <span>Hamilton, Ontario, Canada</span>
+          </div>
+          <div class="detail-row">
+            <span class="mono accent small">GPA</span>
+            <span>3.8 / 4.0</span>
+          </div>
+          <div class="detail-row">
+            <span class="mono accent small">STATUS</span>
+            <span class="accent">Open to Internships</span>
+          </div>
+        </div>
+
+        <div class="about-cta">
+          <button class="btn-primary" onclick="navigateTo('contact')">Contact Me</button>
+          <button class="btn-ghost">Download CV</button>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <div class="about-visual">
+          <div class="avatar-frame">
+            <div class="avatar-placeholder">
+              <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="60" cy="45" r="24" stroke="var(--accent)" stroke-width="1.5" fill="var(--accent)" fill-opacity="0.1"/>
+                <path d="M20 108 Q60 80 100 108" stroke="var(--accent)" stroke-width="1.5" fill="none"/>
+                <circle cx="60" cy="45" r="10" fill="var(--accent)" opacity="0.5"/>
+                <!-- Corner decorations -->
+                <path d="M5 5 L5 20 M5 5 L20 5" stroke="var(--accent)" stroke-width="1.5" opacity="0.6"/>
+                <path d="M115 5 L115 20 M115 5 L100 5" stroke="var(--accent)" stroke-width="1.5" opacity="0.6"/>
+                <path d="M5 115 L5 100 M5 115 L20 115" stroke="var(--accent)" stroke-width="1.5" opacity="0.6"/>
+                <path d="M115 115 L115 100 M115 115 L100 115" stroke="var(--accent)" stroke-width="1.5" opacity="0.6"/>
+              </svg>
+            </div>
+            <div class="avatar-scan"></div>
+          </div>
+        </div>
+
+        <div class="about-timeline">
+          <div class="timeline-title mono accent">// TIMELINE</div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year mono">2024</div>
+              <div class="timeline-content">
+                <strong>Autonomous Drone Project</strong>
+                <p>Built full-stack UAV with ROS2 & custom firmware</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year mono">2023</div>
+              <div class="timeline-content">
+                <strong>VEX Robotics Season 2</strong>
+                <p>Led programming, regionals qualifier</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year mono">2023</div>
+              <div class="timeline-content">
+                <strong>Robotic Arm Build</strong>
+                <p>5-DOF arm with computer vision integration</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year mono">2022</div>
+              <div class="timeline-content">
+                <strong>Started CompEng</strong>
+                <p>McMaster University — Dean's Honour List</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year mono">2021</div>
+              <div class="timeline-content">
+                <strong>First VEX Season</strong>
+                <p>First competitive robotics experience</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT PAGE -->
+  <section class="page" id="contact">
+    <div class="page-header">
+      <div class="page-tag mono accent">04 / CONTACT</div>
+      <h2 class="page-title">Let's Talk</h2>
+      <p class="page-subtitle">Interested in working together, or just want to talk robotics? Reach out.</p>
+    </div>
+
+    <div class="contact-layout">
+      <div class="contact-form-wrap">
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label class="form-label mono">NAME</label>
+            <input type="text" class="form-input" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label mono">EMAIL</label>
+            <input type="email" class="form-input" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label mono">SUBJECT</label>
+            <select class="form-input form-select">
+              <option value="">Select a topic...</option>
+              <option>Internship Opportunity</option>
+              <option>Project Collaboration</option>
+              <option>General Inquiry</option>
+              <option>Just saying hi 👋</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label mono">MESSAGE</label>
+            <textarea class="form-input form-textarea" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">Send Message</button>
+          <div class="form-success" id="formSuccess">
+            <span class="accent">✓</span> Message sent! I'll get back to you within 24h.
+          </div>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-card-title mono accent">// DIRECT LINKS</div>
+          <a href="mailto:alex.chen@email.com" class="contact-link">
+            <div class="contact-link-icon">@</div>
+            <div>
+              <div class="contact-link-label">Email</div>
+              <div class="contact-link-value">alex.chen@email.com</div>
+            </div>
+          </a>
+          <a href="#" class="contact-link">
+            <div class="contact-link-icon">in</div>
+            <div>
+              <div class="contact-link-label">LinkedIn</div>
+              <div class="contact-link-value">linkedin.com/in/alexchen</div>
+            </div>
+          </a>
+          <a href="#" class="contact-link">
+            <div class="contact-link-icon">&lt;/&gt;</div>
+            <div>
+              <div class="contact-link-label">GitHub</div>
+              <div class="contact-link-value">github.com/alexchen-eng</div>
+            </div>
+          </a>
+        </div>
+
+        <div class="contact-availability">
+          <div class="availability-dot"></div>
+          <div>
+            <div class="avail-title">Currently Available</div>
+            <div class="avail-sub mono small">Internships · Co-ops · Contracts</div>
+          </div>
+        </div>
+
+        <div class="contact-note mono small">
+          <span class="accent">$</span> response_time = "within 24h";<br/>
+          <span class="accent">$</span> location = "Hamilton, ON";<br/>
+          <span class="accent">$</span> open_to_remote = true;
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">AC<span class="accent">.</span></div>
+      <div class="footer-nav">
+        <button onclick="navigateTo('home')">Home</button>
+        <button onclick="navigateTo('projects')">Projects</button>
+        <button onclick="navigateTo('about')">About</button>
+        <button onclick="navigateTo('contact')">Contact</button>
+      </div>
+      <div class="footer-copy mono small">© 2025 Alex Chen — CompEng</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
